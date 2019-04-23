@@ -1,15 +1,17 @@
 List of resources of useful pages related to .SQF scripting.
 
-### Basics:
-
 https://community.bistudio.com/wiki/ArmA:_Introduction_to_Scripting
+
+https://community.bistudio.com/wiki/Operators
+
+https://community.bistudio.com/wiki/Variables
 
 https://community.bistudio.com/wiki/Control_Structures
 
 https://community.bistudio.com/wiki/Array
 
-https://community.bistudio.com/wiki/Variables
 
+Scheduler (Important to understand for performance)
 https://community.bistudio.com/wiki/Scheduler
 
 https://community.bistudio.com/wiki/Category:Scripting_Commands_Arma_3
