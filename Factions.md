@@ -1,0 +1,1 @@
+There are two main factions in Armed Alliance: The Regime and The Resistance.
