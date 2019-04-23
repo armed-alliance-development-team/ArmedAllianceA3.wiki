@@ -2,6 +2,8 @@ List of resources of useful pages related to .SQF scripting.
 
 ### Basics:
 
+https://community.bistudio.com/wiki/ArmA:_Introduction_to_Scripting
+
 https://community.bistudio.com/wiki/Control_Structures
 
 https://community.bistudio.com/wiki/Array
